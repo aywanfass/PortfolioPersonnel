@@ -1,0 +1,12 @@
+# NetBeans
+nbproject/private/
+build/
+nbdist/
+dist/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
